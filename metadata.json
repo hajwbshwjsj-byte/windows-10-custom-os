@@ -1,0 +1,5 @@
+{
+  "name": "Windows 10 Web",
+  "description": "A high-fidelity Windows 10 simulation with window management, virtual apps, and a working desktop environment.",
+  "requestFramePermissions": []
+}
